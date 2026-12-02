@@ -5,7 +5,7 @@
 To implement the **SARSA control algorithm** using the Gymnasium `FrozenLake-v1` environment and learn an action-value function that helps the agent select better actions for reaching the goal state while avoiding holes.
 
 ---
-
+ 
 ## Problem Statement
 
 To implement the SARSA (State-Action-Reward-State-Action) control algorithm using the Gymnasium FrozenLake-v1 environment to learn an action-value function (Q-function) and determine an optimal policy for navigating the environment while avoiding holes. The performance of the agent is evaluated by analyzing the learned $Q$-table, state-value function, derived optimal policy, average cumulative reward, and learning convergence curves.
